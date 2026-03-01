@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    margin: 0 auto;
+    width: 1210px;
+}
+.title{
+    color:#fff ;
+    margin-left: 60px;
+}
+.pp{
+    color: black;
+    margin-left: 65px;
+}
+.toys-header{
+    background-image: url('./images/b7d91709e4cec24ebf8935c61f14771c91776af1.jpg');
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+}
+.header-div{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+    align-items: end;
+    height: calc(100vh - 70px);
+
+}
+
+.header-div img{
+    width: 100px;
+    height: 170px;
+    transition: all .3s linear;
+}
+.tetle{
+     background-color: navy;
+     color: #fff;
+    margin-left: 50px;
+}
+.header-div img:hover{
+    transform: scale(2);
+}
+.header img:hover{
+    transform: scale(1.5);
+}
+.header-toys img:hover{
+    transform: scale(1.5);
+    margin-left: 200px;
+}
+.ima{
+    margin-left: 60px;
+}
+.ime{
+    margin-left: 60px;
+}
+.ims{
+    margin-left: 60px;
+}
+.imj{
+    margin-left: 60px;
+}
+.imk{
+    margin-left: 60px;
+}
+.iml{
+    margin-left: 60px;
+}
+.imq{
+    margin-left: 60px;
+}
+.header-img{
+    margin-left: 70px;
+}
+.header-imj{
+    margin-left: 70px;
+}
+.header-iml{
+    margin-left: 70px;
+}
+.header-imq{
+    margin-left: 70px;
+}
+
+.ttt{
+    margin-left: 80px;
+}
+.iii{
+    margin-left: 70px;
+}
+.mmm{
+    margin-left: 80px; 
+}
+.ggg{
+    margin-left: 80px;
+}
+.jjj{
+    margin-left: 80px;
+}
+.ppp{
+    background-color: black;
+    color: #fff;
+    margin-left: 70px;
+    margin-top: 30px;
+}
+.ddd{
+    margin-left: 70px;
+}
+.pi{
+    color: rgb(77, 86, 209);
+    display: flex;
+    margin-top: -200px;
+    margin-left: 500px;
+}
+.h1{
+    background-color: black;
+    color: brown;
+    margin-left: 50px;
+    margin-top: 300px;
+}
+.pip{
+    background-color: rgb(7, 234, 7);
+    color: rgb(2, 44, 2);
+    margin-left: 380px;
+    margin-top: 100px;
+}
+.mim{
+    margin-left:1100px;
+    
+}
+.Asadbek{
+    color: yellowgreen;
+    margin-left: 370px;
+    margin-top: -250px;
+}
+.asadven{
+    margin-left: 70px;
+}
+.Abdurasul{
+    margin-left: 600px;
+    margin-top: -300px;
+}
+.bexruz{
+    color: blue;
+    margin-left: 500px;
+}
+.hadra-header{
+    justify-content: space-between;
+    margin-top: 250px;
+}
+.hash{
+    background-color: maroon;
+    color:black;
+    margin-left: 50px;
+    margin-top: -150px;
+}
+.piy{
+    color: blue;
+    margin-left: 900px;
+    margin-top: -35px;
+}
+.new{
+    margin-top: 10px;
+    margin-left: 800px
+}
+.niw{
+    margin-left: 800px;
+    margin-top: -35px;
+}
+.pep{
+    color: darkblue;
+    margin-left: 900px;
+    margin-top: -35px;
+}
+.pop{
+    color: fuchsia;
+    margin-left: 900px;
+    margin-top: -35px;
+}
+.naw{
+    margin-left: 800px;
+    margin-top: -35px;
+}
+.pup{
+    color: brown;
+    margin-top: -35px;
+    margin-left: 900px;
+}
+.nuw{
+    margin-top: 1px;
+    margin-left: 800px;
+}
+.now{
+    margin-top: -270px;
+    margin-left: 200px;
+}
+.links{
+    list-style-type: none;
+    margin-top: 40px;
+    margin-left: 300px;
+} 
+.linkc{
+    list-style-type: none;
+    margin-left: 600px;
+    margin-top: -170px
+}
+.linkz{
+    list-style-type: none;
+    margin-top: -200px;
+    margin-left: 900px;
+}
+.linkf{
+    list-style-type: none;
+    margin-top: -200px;
+    margin-left: 1100px;
+}
+.nmm{
+    margin-left: -30px;
+    display: flex;
+}
+.pap{
+    background-color: rgb(38, 2, 10);
+    color: #fff;
+    margin-left: 20px;
+    margin-top: 100px;
+}
